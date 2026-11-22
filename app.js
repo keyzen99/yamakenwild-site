@@ -100,7 +100,8 @@
   var series = document.getElementById("series-youtube");
   if (series) series.addEventListener("click", function () { send("YouTubeSeriesClick"); });
 
-  // ---- Follow on Spotify：open.spotify.com のふつうのリンクのまま ----
+  // ---- Spotify のボタン（Listen on Spotify）：open.spotify.com のふつうのリンクのまま ----
+  // 文言は 2026-11-22 に「フォロー」から「聴く」へ。送るイベント名 SpotifyFollowClick は Meta のカスタムコンバージョンと Steve の集計が名前で結びついているので変えない（意味は「Spotify を開いた」）
   // iPhone の Instagram の中でも、このリンクを押せば Spotify アプリが開く（2026-11-21 オーナーの実機）。
   // spotify: で開いて自動で open.spotify.com へ切り替える作りは、Instagram の中で「ウェブサイトを読み込めませんでした」になった＝使わない
   var follow = document.getElementById("follow-spotify");
