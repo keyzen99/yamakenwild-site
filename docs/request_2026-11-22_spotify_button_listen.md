@@ -23,3 +23,7 @@
 ## 測るもの（Steve が毎朝読む）
 - 押下の数（`SpotifyFollowClick`）は成果として読まない。成果は Spotify for Artists の保存・アクティブリスナー・推薦から来た再生の割合（約2日遅れ）。
 - 公開した日時を Steve に伝える（比べる区切り）。
+
+## 公開（2026-11-22 11:33 JST）
+- オーナーの承認（Steve の音楽のセッションで「OK」）を受け、Steve がコミット 6489827 を main に取り込んで push した（サイトのセッションはメッセージを受けられない状態だったため）。11:34 に yamakenwild.com の index.html と i18n.js で「Listen on Spotify」を確認。
+- Steve 側の区切り＝11/22 11:33。押下（SpotifyFollowClick）の意味はここから「Spotify を開いた（聴きに行った）」。
