@@ -1,5 +1,5 @@
 // 4言語（英語・インドネシア語・日本語・スペイン語）。選ぶ順＝?lang= → このタブで選んだ言語 → ブラウザの言語 → 英語。
-// 年表の日本語は第0章のナレーション、英語は第0章の字幕と同じ文（MUS-147）。who・sub・intro は 11/15 夜オーナー OK＝立ち位置は「SF の物語を歌と映像で描く・人の創造をテクノロジーで」（日本語は訳さず日本語として書く）。
+// 年表の日本語は第0章のナレーション、英語は第0章の字幕と同じ文（MUS-147）。who・sub・intro は 11/15 夜オーナー OK（theme＝物語の問いは 12/6 オーナー OK・4言語ネイティブチェック済み）＝立ち位置は「SF の物語を歌と映像で描く・人の創造をテクノロジーで」（日本語は訳さず日本語として書く）。
 (function () {
   "use strict";
   var S = {
@@ -7,6 +7,7 @@
       who: "SF stories, told in songs and visuals.",
       sub: "Japanese Synth Soul music from Tokyo. Human creativity, extended with technology.",
       intro: "The first story.",
+      theme: "In a world where you can live without thinking, will people still think for themselves? DEBUG MY LIFE is built around that question, and draws on things I've lived through myself.",
       series: "Watch the series on YouTube",
       ainote: "Visuals made with AI.",
       chapter: "00 — Prologue",
@@ -28,6 +29,7 @@
       who: "Kisah fiksi ilmiah, dituturkan lewat lagu dan visual.",
       sub: "Musik Japanese Synth Soul dari Tokyo. Kreativitas manusia, diperluas dengan teknologi.",
       intro: "Kisah pertamanya.",
+      theme: "Di dunia tempat kita bisa hidup tanpa perlu berpikir, akankah manusia tetap berpikir dengan kepalanya sendiri? DEBUG MY LIFE berpusat pada pertanyaan itu, dan juga diwarnai oleh pengalaman saya sendiri.",
       series: "Tonton serinya di YouTube",
       ainote: "Visual dibuat dengan AI.",
       chapter: "00 — Prolog",
@@ -49,6 +51,7 @@
       who: "SF の物語を、歌と映像で描く。",
       sub: "東京発、シンセ・ソウル。人の創造を、テクノロジーでかたちにする。",
       intro: "その最初の物語。",
+      theme: "考えなくても生きていける世界で、人はそれでも自分で考えるのか。DEBUG MY LIFE は、この問いを軸に、自分が経験してきたことも重ねて書いている物語です。",
       series: "YouTube でシリーズを観る",
       ainote: "映像は AI でつくっています。",
       chapter: "00 — プロローグ",
@@ -70,6 +73,7 @@
       who: "Historias de ciencia ficción, contadas en canciones e imágenes.",
       sub: "Japanese Synth Soul desde Tokio. Creatividad humana, ampliada con tecnología.",
       intro: "La primera historia.",
+      theme: "En un mundo donde se puede vivir sin tener que pensar, ¿seguirá la gente pensando por sí misma? DEBUG MY LIFE gira en torno a esa pregunta y se nutre de cosas que yo mismo he vivido.",
       series: "Mira la serie en YouTube",
       ainote: "Imágenes creadas con IA.",
       chapter: "00 — Prólogo",

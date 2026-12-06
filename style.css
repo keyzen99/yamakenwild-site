@@ -39,6 +39,8 @@ section.listen { border-top: 0; padding-top: 12px; }
 /* 題は映像の題と同じ形＝Helvetica Neue Medium・大文字・字間を広く・縁も影もなし（Video Maker dml_type.py） */
 .story h2.series { margin: 8px 0 6px; color: var(--text); font-size: 30px; font-weight: 500; letter-spacing: .22em; line-height: 1.2; text-transform: none; text-align: center; }
 .story p.intro { text-align: center; color: var(--muted); margin-bottom: 16px; }
+/* 物語の問い（2026-12-06 オーナー OK）＝intro の下・本文の色で少し小さく・中央 */
+.story p.theme { text-align: center; font-size: 15px; line-height: 1.7; margin: 0 auto 20px; max-width: 30em; }
 .embed-short { position: relative; width: 100%; max-width: 300px; margin: 0 auto; aspect-ratio: 9 / 16; background: #111520; border-radius: 12px; overflow: hidden; }
 .embed-short #youtube-embed, .embed-short iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .story .ai-note { text-align: center; }
